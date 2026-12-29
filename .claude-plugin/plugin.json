@@ -1,0 +1,14 @@
+{
+  "name": "invoice-quote",
+  "displayName": "Invoice & Quote",
+  "version": "1.0.0",
+  "description": "Works out the price for a job, writes the quote or estimate for the client and turns an accepted quote into an invoice, as text or as a clean document with your logo. Also makes a matching letterhead (Briefbogen). For freelancers and small businesses: services, workshops and shops. Works in any currency and in the client's language, for example a German Angebot or Rechnung. Shows every number and never invents costs, tax rates or invoice numbers.",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/mds-studio-1/invoice-quote",
+  "repository": "https://github.com/mds-studio-1/invoice-quote",
+  "privacyPolicyUrl": "https://github.com/mds-studio-1/invoice-quote/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/mds-studio-1/invoice-quote/issues",
+  "keywords": ["invoice", "quote", "estimate", "price", "pricing", "proposal", "rechnung", "angebot", "letterhead", "briefbogen", "small-business", "freelance"],
+  "author": { "name": "MDS STUDIO" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "invoice-quote",
+  "owner": { "name": "MDS STUDIO" },
+  "description": "Invoice & Quote by MDS STUDIO: price, quote and invoice for small businesses.",
+  "plugins": [
+    {
+      "name": "invoice-quote",
+      "source": "./",
+      "description": "Work out the price, write the quote or estimate and turn it into an invoice."
+    }
+  ]
+}
